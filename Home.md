@@ -92,4 +92,33 @@ More about JSON: http://www.w3schools.com/json/
 
 ## APP js library: IU.JS
 
-###usage 
+###Usage 
+
+1. Create new instance of App Class:   var app = new IU.App();
+
+###Reference
+
+Constructor
+App()
+
+##Properties
+.user
+.header
+.galaxies
+.systems
+.planets
+.message
+
+##Methods
+.init(dom1,dom2,dom3,dom4)
+.login()
+.signup()
+.logout()
+.getGalaxies(callback)
+.drawGalaxies()
+.getSystems(id)
+.drawSystems()
+.drawUniverseBackground(domClass)
+.addPlanet()
+.eidtPlanet()
+.leaveSystem()
