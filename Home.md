@@ -99,26 +99,44 @@ More about JSON: http://www.w3schools.com/json/
 ###Reference
 
 Constructor
+
 App()
 
 ##Properties
 .user
+
 .header
+
 .galaxies
+
 .systems
+
 .planets
+
 .message
+
 
 ##Methods
 .init(dom1,dom2,dom3,dom4)
+
 .login()
+
 .signup()
+
 .logout()
+
 .getGalaxies(callback)
+
 .drawGalaxies()
+
 .getSystems(id)
+
 .drawSystems()
+
 .drawUniverseBackground(domClass)
+
 .addPlanet()
+
 .eidtPlanet()
+
 .leaveSystem()
